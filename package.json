@@ -1,0 +1,19 @@
+{
+  "name": "kampala-school-of-theology-website",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Multi-page responsive Kampala School of Theology website using HTML, Tailwind CSS v3 and Vanilla JavaScript.",
+  "scripts": {
+    "build": "tailwindcss -i ./src/input.css -o ./assets/css/styles.css --minify",
+    "watch:css": "tailwindcss -i ./src/input.css -o ./assets/css/styles.css --watch",
+    "serve": "live-server --port=5500 --open=/index.html",
+    "dev": "concurrently \"npm:watch:css\" \"npm:serve\""
+  },
+  "devDependencies": {
+    "autoprefixer": "^10.4.20",
+    "concurrently": "^9.1.2",
+    "live-server": "^1.2.2",
+    "postcss": "^8.5.1",
+    "tailwindcss": "^3.4.17"
+  }
+}
